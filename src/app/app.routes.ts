@@ -5,7 +5,6 @@ import { LayoutComponent } from './pages/layout/layout.component';
 import { DashboardComponent } from './pages/dashboard/dashboard.component';
 import { EmployeeComponent } from './pages/employee/employee.component';
 import { ProjectComponent } from './pages/project/project.component';
-import { ProjectEmployeesComponent } from './pages/project-employees/project-employees.component';
 
 export const routes: Routes = [
 
@@ -33,10 +32,6 @@ export const routes: Routes = [
             {
                  path: 'project',
                  component: ProjectComponent
-            },
-            {
-                path:'project-employee',
-                component: ProjectEmployeesComponent
             }
 
         ]

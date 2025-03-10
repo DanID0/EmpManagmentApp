@@ -33,6 +33,7 @@ close(){
 }
 onEdit(obj:Employee){
   this.employeeObj = obj;
+  
 }
 getEmployees(){
   this.empService.getEmployees().subscribe((res:Employee[])=>{
